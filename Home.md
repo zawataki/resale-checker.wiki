@@ -1,5 +1,6 @@
 Welcome to the resale-checker wiki!
 
+## Tips
 If you know a resale page URL,
 you can check resale info using the URL like below:
 ```shell
